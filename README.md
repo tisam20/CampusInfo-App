@@ -75,6 +75,6 @@ Aplikasi ini memiliki fitur utama berupa daftar pengumuman, jadwal kuliah, dan p
 
 ## Repository
 
-(ISI LINK GITHUB)
+https://github.com/tisam20/CampusInfo-App.git
 
 ---
